@@ -1,0 +1,4 @@
+interface:
+  display_name: "Farm SLURM HPC"
+  short_description: "Run scripts and analysis jobs on Farm with SLURM"
+  default_prompt: "Prepare, submit, monitor, and analyze SLURM jobs for Farm HPC workloads."
